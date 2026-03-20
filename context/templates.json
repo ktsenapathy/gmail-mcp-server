@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Meeting confirmation",
+    "trigger": "meeting",
+    "description": "Confirm attendance at a meeting",
+    "template": "Hi {name},\n\nThanks for the invite. I'll be there on {date} at {time}.\n\nLet me know if there's anything you'd like me to prepare in advance.\n\nBest,\n{my_name}"
+  },
+  {
+    "name": "Request acknowledged",
+    "trigger": "request",
+    "description": "Acknowledge a request and set expectations",
+    "template": "Hi {name},\n\nThanks for reaching out. I've received your request and will get back to you by {deadline}.\n\nBest,\n{my_name}"
+  },
+  {
+    "name": "Information request",
+    "trigger": "question",
+    "description": "Answer a question or provide requested information",
+    "template": "Hi {name},\n\n{answer}\n\nLet me know if you have any follow-up questions.\n\nBest,\n{my_name}"
+  },
+  {
+    "name": "Decline politely",
+    "trigger": "decline",
+    "description": "Politely decline an invitation or request",
+    "template": "Hi {name},\n\nThank you for thinking of me. Unfortunately I'm unable to {action} at this time due to {reason}.\n\nI hope we can connect on this in the future.\n\nBest,\n{my_name}"
+  }
+]

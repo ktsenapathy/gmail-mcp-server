@@ -1,0 +1,23 @@
+Q: How do I reset my password?
+A: Visit the login page and click "Forgot password". A reset link is sent to your registered email.
+
+Q: How do I upgrade my plan?
+A: Go to Settings > Billing > Change Plan. Changes take effect immediately and are prorated.
+
+Q: Can I export my data?
+A: Yes. Go to Settings > Data > Export. You will receive a download link within 24 hours.
+
+Q: How do I add team members?
+A: Go to Settings > Team > Invite. Team members can be assigned roles: Admin, Editor, Viewer.
+
+Q: What payment methods do you accept?
+A: We accept Visa, Mastercard, Amex, and PayPal. Annual plans can be paid by bank transfer.
+
+Q: How do I cancel my subscription?
+A: Go to Settings > Billing > Cancel Subscription. Access continues until the end of the billing period.
+
+Q: Is my data encrypted?
+A: Yes. All data is encrypted at rest (AES-256) and in transit (TLS 1.3).
+
+Q: Where are your servers located?
+A: Primarily US-East and EU-West. Data residency options are available on Enterprise plans.
